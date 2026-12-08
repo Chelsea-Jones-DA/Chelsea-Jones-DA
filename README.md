@@ -6,6 +6,6 @@ I transform messy, inconsistent operational datasets into clean data models and 
 
 **Core Stack:** `Power BI` • `Power Query (M)` • `DAX` • `SQL (MySQL)` • `Excel` • `Tableau`
 
-📌 **Featured Projects Below:** Explore end-to-end repositories covering municipal health inspection audits, multi-campus operational metrics, and relational retail data modeling.
+📌 **Featured Projects:** Explore end-to-end repositories covering municipal health inspection audits, multi-campus operational metrics, and relational retail data modeling.
 
 🔗 **Connect & View More:** [LinkedIn](https://www.linkedin.com/in/chelseajones41/) • [Tableau](https://public.tableau.com/app/profile/chelseajones41)
